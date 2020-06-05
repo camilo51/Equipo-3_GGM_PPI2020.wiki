@@ -1,4 +1,4 @@
-#> > > > > > > > > > > > > > > > > > > > > > > > > FOUTIC
+# FOUTIC
 
 
 ## PROBLEMA
