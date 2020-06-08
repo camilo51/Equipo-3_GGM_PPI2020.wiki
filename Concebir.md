@@ -1,4 +1,4 @@
-![](IMG-2020608-WA0006.jpg)# FOUTIC
+# FOUTIC
 
 
 ## PROBLEMA
@@ -18,3 +18,5 @@ mejorar su estrategia de marketing y contenido de las páginas.
 > > Lograr que la microempresa tenga una mejor estrategia de marketing, contenido e
 información de redes, permitiendo un mayor número de ventas en el mercado, además de proporcionarle
 comodidad y seguridad al cliente al utilizar esta modalidad virtual
+
+![](IMG-2020608-WA0006.jpg)
