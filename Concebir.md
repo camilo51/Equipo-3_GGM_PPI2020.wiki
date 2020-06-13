@@ -22,4 +22,10 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual
 ## DIAGRAMA ESPINA DE PESCADO
 
 
-## 
+## IDENTIFICACIÓN DE LOS INTERESADOS
+(la imagen que le envie al correo acuerdese de montarla tati)
+
+## VISIÓN
+> > Queremos ser una empresa líder de venta por catálogos, donde nuestros
+clientes se sientan seguros de adquirir su producto, brindando seguridad y
+garantías en las compras realizadas aún solo click.
