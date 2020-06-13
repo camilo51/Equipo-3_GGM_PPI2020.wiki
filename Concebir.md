@@ -3,7 +3,7 @@
 
 ## PROBLEMA
 
-> > > ¿Tiene conocimiento de que la mayoría de las
+> >  ¿Tiene conocimiento de que la mayoría de las
 microempresas tienen un 30% de posibilidad de desaparecer, debido a que no tienen una buena
 estrategia de marketing y contenidos, causando pérdidas hasta el punto de llegar a desaparecer?
 
@@ -22,3 +22,4 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual
 ## DIAGRAMA ESPINA DE PESCADO
 
 
+## 
