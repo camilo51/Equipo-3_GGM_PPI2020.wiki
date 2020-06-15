@@ -23,9 +23,9 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/espina%20de%20pescado.jpg)
 
-
 ## IDENTIFICACIÓN DE LOS INTERESADOS
-(la imagen que le envie al correo acuerdese de montarla tati)
+
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/LOS%20INTERESADOS.JPG)
 
 ## VISIÓN
 > > Queremos ser una empresa líder de venta por catálogos, donde nuestros
