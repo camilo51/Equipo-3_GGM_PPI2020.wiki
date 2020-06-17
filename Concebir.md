@@ -31,3 +31,7 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual
 > > Queremos ser una empresa líder de venta por catálogos, donde nuestros
 clientes se sientan seguros de adquirir su producto, brindando seguridad y
 garantías en las compras realizadas aún solo click.
+
+## VALIDACIÓN DE USUARIOS
+
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg)
