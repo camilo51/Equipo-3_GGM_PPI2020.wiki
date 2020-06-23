@@ -30,7 +30,7 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual.
 ## VISIÓN
 > > Queremos hacer crecer una empresa para que sea líder en venta de catálogos, donde los clientes se sientan 
 seguros de adquirir su producto, ya que se brindará seguridad y garantías en las compras realizadas 
-a un solo click.
+aún solo click.
 
 ## VALIDACIÓN DE USUARIOS
 
