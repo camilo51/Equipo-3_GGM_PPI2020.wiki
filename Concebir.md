@@ -4,20 +4,20 @@
 ## PROBLEMA
 
 > >  ¿Tiene conocimiento de que la mayoría de las
-microempresas tienen un 30% de posibilidad de desaparecer, debido a que no tienen una buena
-estrategia de marketing y contenidos, causando pérdidas hasta el punto de llegar a desaparecer?
+microempresas tienen un 70% de posibilidad de desaparecer, debido a que no tienen una buena
+estrategia de marketing, causando pérdidas hasta el punto de llegar a desaparecer? Existe un caso en particular de una empresa llamada "FOUTIC" la cual por no tener una buena 
+estrategia de marketing no a obtenido muy buenos resultados
 
 ## ALCANCE
 
-> > Introducir a las microempresas al comercio electrónico por medio de nuestro sitio web,
-afianzando y dando a conocer nuestros servicios en el sector económico y así cumplir el objetivo de
-mejorar su estrategia de marketing y contenido de las páginas.
+> > Introducir a la empresa FOUTIC al comercio electrónico por medio del sitio web que le proporcionaremos,
+afianzando y dando a conocer sus servicios en el sector económico y así cumplir el objetivo de
+mejorar su estrategia de marketing.
 
 ## OBJETIVO GENERAL
 
-> > Lograr que la microempresa tenga una mejor estrategia de marketing, contenido e
-información de redes, permitiendo un mayor número de ventas en el mercado, además de proporcionarle
-comodidad y seguridad al cliente al utilizar esta modalidad virtual
+> > Lograr que la empresa FOUTIC tenga una mejor estrategia de marketing, permitiendo un mayor número de ventas en el mercado, además de proporcionarle
+comodidad y seguridad al cliente al utilizar esta modalidad virtual.
 
 ## DIAGRAMA ESPINA DE PESCADO
 
