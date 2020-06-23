@@ -28,9 +28,7 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual.
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/LOS%20INTERESADOS.JPG)
 
 ## VISIÓN
-> > Queremos hacer crecer una empresa para que sea líder en venta de catálogos, donde los clientes se sientan 
-seguros de adquirir su producto, ya que se brindará seguridad y garantías en las compras realizadas 
-aún solo click.
+> > Es un servicio para una empresa que tiene la necesidad de mejorar su estrategia de marketing y se llama FOUTIC, es una página web que mostrará las diferentes prendas de ropa que proporciona esta empresa a diferencia de tiendas online nuestra página permitirá al usuario modificar prendas vistas en la pagina y enviar sus propios diseños para ser confeccionados
 
 ## VALIDACIÓN DE USUARIOS
 
