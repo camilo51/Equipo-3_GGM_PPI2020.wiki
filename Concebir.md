@@ -28,9 +28,9 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual.
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/LOS%20INTERESADOS.JPG)
 
 ## VISIÓN
-> > Queremos ser una empresa líder de venta por catálogos, donde nuestros
-clientes se sientan seguros de adquirir su producto, brindando seguridad y
-garantías en las compras realizadas aún solo click.
+> > Queremos hacer crecer una empresa para que sea líder en venta de catálogos, donde los clientes se sientan 
+seguros de adquirir su producto, ya que se brindará seguridad y garantías en las compras realizadas 
+aún solo click.
 
 ## VALIDACIÓN DE USUARIOS
 
