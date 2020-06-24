@@ -33,3 +33,21 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual.
 ## VALIDACIÓN DE USUARIOS
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg)
+
+<table style="width:100%">
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td>
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+    <td>94</td>
+  </tr>
+</table>
