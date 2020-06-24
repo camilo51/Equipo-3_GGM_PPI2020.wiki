@@ -1,27 +1,17 @@
 # FOUTIC
 
 
+
+## DIAGRAMA ESPINA DE PESCADO
+
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Falta%20de%20estrategia%20publicitaria.jpg)
+
 ## PROBLEMA
 
 > >  ¿Tiene conocimiento de que la mayoría de las
 micro-empresas tienen un 70% de posibilidad de desaparecer (según cámara de comercio), debido a que no tienen una buena
 estrategia de marketing, causando pérdidas hasta el punto de llegar a cierre?. Existe un caso en particular de una empresa llamada "FOUTIC" la cual por no tener una buena 
 estrategia de marketing no ha obtenido muy buenos resultados.
-
-## ALCANCE
-
-> > Introducir a la empresa FOUTIC al comercio electrónico por medio del sitio web que le proporcionaremos,
-afianzando y dando a conocer sus servicios en el sector económico y así cumplir el objetivo de
-mejorar su estrategia de marketing.
-
-## OBJETIVO GENERAL
-
-> > Lograr que la empresa FOUTIC tenga una mejor estrategia de marketing, permitiendo un mayor número de ventas en el mercado, además de proporcionarle
-comodidad y seguridad al cliente al utilizar esta modalidad virtual.
-
-## DIAGRAMA ESPINA DE PESCADO
-
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Falta%20de%20estrategia%20publicitaria.jpg)
 
 ## IDENTIFICACIÓN DE LOS INTERESADOS
 
@@ -51,3 +41,15 @@ comodidad y seguridad al cliente al utilizar esta modalidad virtual.
     <td>94</td>
   </tr>
 </table>
+=================ESTO NO SE SABE SI VA======================================
+## ALCANCE
+
+> > Introducir a la empresa FOUTIC al comercio electrónico por medio del sitio web que le proporcionaremos,
+afianzando y dando a conocer sus servicios en el sector económico y así cumplir el objetivo de
+mejorar su estrategia de marketing.
+
+## OBJETIVO GENERAL
+
+> > Lograr que la empresa FOUTIC tenga una mejor estrategia de marketing, permitiendo un mayor número de ventas en el mercado, además de proporcionarle
+comodidad y seguridad al cliente al utilizar esta modalidad virtual.
+
