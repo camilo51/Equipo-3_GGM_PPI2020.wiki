@@ -42,6 +42,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
   </tr>
 </table>
 =================ESTO NO SE SABE SI VA======================================
+
 ## ALCANCE
 
 > > Introducir a la empresa FOUTIC al comercio electrónico por medio del sitio web que le proporcionaremos,
