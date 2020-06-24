@@ -8,8 +8,8 @@
 
 ## PROBLEMA
 
-> >  ¿Tiene conocimiento de que la mayoría de las
-micro-empresas tienen un 70% de posibilidad de desaparecer (según cámara de comercio), debido a que no tienen una buena
+> >  ¿Tiene conocimiento de que según IARA (Es un grupo de consultaría de compañías) la mayoría de las
+micro-empresas tienen un 70% de posibilidad de desaparecer, debido a que no tienen una buena
 estrategia de marketing, causando pérdidas hasta el punto de llegar a cierre?. Existe un caso en particular de una empresa llamada "FOUTIC" la cual por no tener una buena 
 estrategia de marketing no ha obtenido muy buenos resultados.
 
