@@ -24,44 +24,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg) 
 
-<table style="height: 100%">
-<tr>
-<th>Nombre</th>
-<td>Docentes</td>
-</tr>
-<tr>
-<th>Función</th>
-<td></td>
-</tr>
-<tr>
-<th>Relevancia</th>
-<td></td>
-</tr>
-<tr>
-<th>Rol en el sistema</th>
-<td></td>
-</tr>
-<tr>
-<th>Contacto</th>
-<td></td>
-</tr>
-<tr>
-<th>Responsabilidad</th>
-<td></td>
-</tr>
-<tr>
-<th>Conocimientos</th>
-<td></td>
-</tr>
-<tr>
-<th>Disponibilidad</th>
-<td></td>
-</tr>
-<tr>
-<th>Objetivos</th>
-<td></td>
-</tr>
-</table>
+
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
