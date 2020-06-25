@@ -66,6 +66,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <table style="height: 100%">
 <tr>
 <th>hola mundo</th>
+<td>Hola mun2</td>
 </tr>
 </table>
 =================ESTO NO SE SABE SI VA======================================
