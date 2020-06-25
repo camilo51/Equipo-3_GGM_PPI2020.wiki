@@ -142,39 +142,42 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
-<td></td>
+<td>Hackers</td>
 </tr>
 <tr>
 <th>Función</th>
-<td></td>
+<td>Usuario</td>
 </tr>
 <tr>
 <th>Relevancia</th>
-<td></td>
+<td>Alta</td>
 </tr>
 <tr>
 <th>Rol en el sistema</th>
-<td></td>
+<td>Monitor de seguridad informatica</td>
 </tr>
 <tr>
 <th>Contacto</th>
-<td></td>
+<td>Tiene informacion disponible solo para la empresa(informacion anonima)</td>
 </tr>
 <tr>
 <th>Responsabilidad</th>
-<td></td>
+<td>Encargarse de la seguridad del aplicativo web</td>
 </tr>
 <tr>
 <th>Conocimientos</th>
-<td></td>
+<td><ul>
+<li>Saber de seguridad informatica</li>
+<li>Saber programar</li>
+</ul></td>
 </tr>
 <tr>
 <th>Disponibilidad</th>
-<td></td>
+<td>Disponible cada que el aplicativo web lo requiera</td>
 </tr>
 <tr>
 <th>Objetivos</th>
-<td></td>
+<td>Escontrar vulnerabilidades en el aplicativo web</td>
 </tr>
 </table>
 =================ESTO NO SE SABE SI VA======================================
