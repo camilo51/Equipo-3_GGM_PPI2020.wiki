@@ -15,7 +15,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ## IDENTIFICACIÓN DE LOS INTERESADOS
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/LOS%20INTERESADOS.JPG)
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/inter.jpg)
 
 ## VISIÓN
 > > Es un servicio para una empresa que tiene la necesidad de mejorar su estrategia de marketing y se llama FOUTIC, es un aplicativo web que mostrará las diferentes prendas de ropa que proporciona esta empresa a diferencia de tiendas online nuestro aplicativo permitirá al usuario modificar prendas vistas en la pagina y enviar sus propios diseños para ser confeccionados.
