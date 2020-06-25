@@ -23,53 +23,47 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 ## VALIDACIÓN DE USUARIOS
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg)
-    
-    <table style="height: 100%">
-        <tr>
-            <th>Nombre</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Función</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Relevancia</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Rol en el sistema</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Contacto</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Responsabilidad</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Conocimientos</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Disponibilidad</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Objetivos</th>
-            <td></td>
-        </tr>
-    </table>
-
+<style>
+.colores th {
+background: pink;
+padding: 10px;
+}
+</style>   
 <table style="height: 100%">
 <tr>
-<th>hola mundo</th>
-<td>Hola mun2</td>
+<th>Nombre</th>
+<td></td>
+</tr>
+<tr>
+<th>Función</th>
+<td></td>
 </tr>
 <tr>
 <th>Relevancia</th>
+<td></td>
+</tr>
+<tr>
+<th>Rol en el sistema</th>
+<td></td>
+</tr>
+<tr>
+<th>Contacto</th>
+<td></td>
+</tr>
+<tr>
+<th>Responsabilidad</th>
+<td></td>
+</tr>
+<tr>
+<th>Conocimientos</th>
+<td></td>
+</tr>
+<tr>
+<th>Disponibilidad</th>
+<td></td>
+</tr>
+<tr>
+<th>Objetivos</th>
 <td></td>
 </tr>
 </table>
