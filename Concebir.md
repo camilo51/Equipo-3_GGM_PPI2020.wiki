@@ -23,24 +23,51 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 ## VALIDACIÓN DE USUARIOS
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg)
-
-<table style="width:100%">
-  <tr>
-    <th>Firstname</th>
-    <th>Lastname</th>
-    <th>Age</th>
-  </tr>
-  <tr>
-    <td>Jill</td>
-    <td>Smith</td>
-    <td>50</td>
-  </tr>
-  <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
-    <td>94</td>
-  </tr>
-</table>
+    <style>
+        .colores th {
+            background: pink;
+            padding: 10px;
+            
+        }
+    </style>
+    <table border="1">
+        <tr class="colores">
+            <th>Nombre</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Función</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Relevancia</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Rol en el sistema</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Contacto</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Responsabilidad</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Conocimientos</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Disponibilidad</th>
+            <td></td>
+        </tr>
+        <tr class="colores">
+            <th>Objetivos</th>
+            <td></td>
+        </tr>
+    </table>
 =================ESTO NO SE SABE SI VA======================================
 
 ## ALCANCE
