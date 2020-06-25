@@ -28,39 +28,39 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
-<td></td>
+<td>Docentes.</td>
 </tr>
 <tr>
 <th>Función</th>
-<td></td>
+<td>Supervisores.</td>
 </tr>
 <tr>
 <th>Relevancia</th>
-<td></td>
+<td>Media alta.</td>
 </tr>
 <tr>
 <th>Rol en el sistema</th>
-<td></td>
+<td>Docente de la Institución Educativa Gabriel Garcia Marquez.</td>
 </tr>
 <tr>
 <th>Contacto</th>
-<td></td>
+<td>Contacto solo disponible para la empresa.</td>
 </tr>
 <tr>
 <th>Responsabilidad</th>
-<td></td>
+<td>Hacer una correcta revisión del aplicativo en donde encuentre fallos o errores para corregir.</td>
 </tr>
 <tr>
 <th>Conocimientos</th>
-<td></td>
+<td>Debe de estar interesado para que su punto de vista este a un punto máximo y encuentre mejoras y fallas.</td>
 </tr>
 <tr>
 <th>Disponibilidad</th>
-<td></td>
+<td>Debe de ofrecer unos horarios en donde su disponibilidad sea al máximo para que su concentración sea mayor.</td>
 </tr>
 <tr>
 <th>Objetivos</th>
-<td></td>
+<td>Brindar su opinión y apoyo para que el aplicativo web sea mejor.</td>
 </tr>
 </table>
 
