@@ -24,7 +24,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg) 
 
-=================Tabla #1=================
+### ================= Tabla #1=================
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
@@ -64,7 +64,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 </tr>
 </table>
 
-=================Tabla #2=================
+### =================Tabla #2=================
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
@@ -104,47 +104,47 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 </tr>
 </table>
 
-=================Tabla #3=================
+### =================Tabla #3=================
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
-<td></td>
+<td>Dueños de la empresa</td>
 </tr>
 <tr>
 <th>Función</th>
-<td></td>
+<td>Clientes</td>
 </tr>
 <tr>
 <th>Relevancia</th>
-<td></td>
+<td>Alto</td>
 </tr>
 <tr>
 <th>Rol en el sistema</th>
-<td></td>
+<td>Dueño de la empresa</td>
 </tr>
 <tr>
 <th>Contacto</th>
-<td></td>
+<td>El contacto de los dueños de la empresa la encontraremos en la aplicativo web</td>
 </tr>
 <tr>
 <th>Responsabilidad</th>
-<td></td>
+<td>Se encargan de proporcionar el producto que se vende en el aplicativo web</td>
 </tr>
 <tr>
 <th>Conocimientos</th>
-<td></td>
+<td>Tener conocimiento sobre todo lo relacionado con el proyecto, sobre administrar y liderar</td>
 </tr>
 <tr>
 <th>Disponibilidad</th>
-<td></td>
+<td>Tiene que estar disponible cada que el aplicativo web o personas encargadas lo requiera</td>
 </tr>
 <tr>
 <th>Objetivos</th>
-<td></td>
+<td>Dirigir el proyecto y tomar decisiones beneficiosas para la empresa</td>
 </tr>
 </table>
 
-=================Tabla #4=================
+### =================Tabla #4=================
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
