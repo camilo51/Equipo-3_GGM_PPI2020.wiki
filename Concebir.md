@@ -24,7 +24,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg)
     
-    <table border="1">
+    <table>
         <tr>
             <th>Nombre</th>
             <td></td>
