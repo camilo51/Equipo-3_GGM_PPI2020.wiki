@@ -63,90 +63,15 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <td></td>
 </tr>
 </table>
+
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
-<td></td>
+<td>Competencias</td>
 </tr>
 <tr>
 <th>Función</th>
-<td></td>
-</tr>
-<tr>
-<th>Relevancia</th>
-<td></td>
-</tr>
-<tr>
-<th>Rol en el sistema</th>
-<td></td>
-</tr>
-<tr>
-<th>Contacto</th>
-<td></td>
-</tr>
-<tr>
-<th>Responsabilidad</th>
-<td></td>
-</tr>
-<tr>
-<th>Conocimientos</th>
-<td></td>
-</tr>
-<tr>
-<th>Disponibilidad</th>
-<td></td>
-</tr>
-<tr>
-<th>Objetivos</th>
-<td></td>
-</tr>
-</table>
-<table style="height: 100%">
-<tr>
-<th>Nombre</th>
-<td></td>
-</tr>
-<tr>
-<th>Función</th>
-<td></td>
-</tr>
-<tr>
-<th>Relevancia</th>
-<td></td>
-</tr>
-<tr>
-<th>Rol en el sistema</th>
-<td></td>
-</tr>
-<tr>
-<th>Contacto</th>
-<td></td>
-</tr>
-<tr>
-<th>Responsabilidad</th>
-<td></td>
-</tr>
-<tr>
-<th>Conocimientos</th>
-<td></td>
-</tr>
-<tr>
-<th>Disponibilidad</th>
-<td></td>
-</tr>
-<tr>
-<th>Objetivos</th>
-<td></td>
-</tr>
-</table>
-<table style="height: 100%">
-<tr>
-<th>Nombre</th>
-<td>Hackers</td>
-</tr>
-<tr>
-<th>Función</th>
-<td>Usuario</td>
+<td>Se ocupa de la protección de los intereses de los consumidores y de la protección de la libre competencia en los mercados.</td>
 </tr>
 <tr>
 <th>Relevancia</th>
@@ -154,30 +79,108 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 </tr>
 <tr>
 <th>Rol en el sistema</th>
-<td>Monitor de seguridad informatica</td>
+<td>Competencia directa y competencia indirecta</td>
 </tr>
 <tr>
 <th>Contacto</th>
-<td>Tiene informacion disponible solo para la empresa(informacion anonima)</td>
+<td>Tiene canales de contacto disponibles por medios digitales y presenciales</td>
 </tr>
 <tr>
 <th>Responsabilidad</th>
-<td>Encargarse de la seguridad del aplicativo web</td>
+<td>Competir libremente y respetar las normas para una competencia efectiva</td>
+</tr>
+<tr>
+<th>Conocimientos</th>
+<td>La competencia tiene control sobre los precios que puedan tener tanto oferentes como consumidores, de la variedad de los bienes que se encuentran en el mercado y la facilidad con la que nuevos oferentes entran al mercado.</td>
+</tr>
+<tr>
+<th>Disponibilidad</th>
+<td>Estos oferentes se encuentran disponibles según los horarios de atención establecidos en sus empresas.</td>
+</tr>
+<tr>
+<th>Objetivos</th>
+<td>Restringir la competencia y/o dañar a los competidores.</td>
+</tr>
+</table>
+
+<table style="height: 100%">
+<tr>
+<th>Nombre</th>
+<td></td>
+</tr>
+<tr>
+<th>Función</th>
+<td></td>
+</tr>
+<tr>
+<th>Relevancia</th>
+<td></td>
+</tr>
+<tr>
+<th>Rol en el sistema</th>
+<td></td>
+</tr>
+<tr>
+<th>Contacto</th>
+<td></td>
+</tr>
+<tr>
+<th>Responsabilidad</th>
+<td></td>
+</tr>
+<tr>
+<th>Conocimientos</th>
+<td></td>
+</tr>
+<tr>
+<th>Disponibilidad</th>
+<td></td>
+</tr>
+<tr>
+<th>Objetivos</th>
+<td></td>
+</tr>
+</table>
+
+<table style="height: 100%">
+<tr>
+<th>Nombre</th>
+<td>Hackers.</td>
+</tr>
+<tr>
+<th>Función</th>
+<td>Usuario.</td>
+</tr>
+<tr>
+<th>Relevancia</th>
+<td>Alta.</td>
+</tr>
+<tr>
+<th>Rol en el sistema</th>
+<td>Monitor de seguridad informatica.</td>
+</tr>
+<tr>
+<th>Contacto</th>
+<td>Tiene informacion disponible solo para la empresa(informacion anonima).</td>
+</tr>
+<tr>
+<th>Responsabilidad</th>
+<td>Encargarse de la seguridad del aplicativo web.</td>
 </tr>
 <tr>
 <th>Conocimientos</th>
 <td><ul>
-<li>Saber de seguridad informatica</li>
-<li>Saber programar</li>
+<li>Saber de seguridad informatica.</li>
+<li>Saber programar.</li>
 </ul></td>
 </tr>
 <tr>
 <th>Disponibilidad</th>
-<td>Disponible cada que el aplicativo web lo requiera</td>
+<td>Disponible cada que el aplicativo web lo requiera.</td>
 </tr>
 <tr>
 <th>Objetivos</th>
-<td>Escontrar vulnerabilidades en el aplicativo web</td>
+<td>Escontrar vulnerabilidades en el aplicativo web.</td>
 </tr>
 </table>
 =================ESTO NO SE SABE SI VA======================================
