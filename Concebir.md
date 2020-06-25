@@ -68,6 +68,10 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <th>hola mundo</th>
 <td>Hola mun2</td>
 </tr>
+<tr>
+<th>Relevancia</th>
+<td></td>
+</tr>
 </table>
 =================ESTO NO SE SABE SI VA======================================
 
