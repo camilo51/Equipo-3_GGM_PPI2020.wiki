@@ -27,7 +27,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <table style="height: 100%">
 <tr>
 <th>Nombre</th>
-<td></td>
+<td>Docentes</td>
 </tr>
 <tr>
 <th>Función</th>
