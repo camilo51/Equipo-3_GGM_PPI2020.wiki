@@ -22,7 +22,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ## VALIDACIÓN DE USUARIOS
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Validaci%C3%B3n%204%20ususarios.jpeg) 
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Cuadrante%201.jpg) 
 
 ### ================= Tabla #1=================
 <table style="height: 100%">
