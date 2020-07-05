@@ -29,7 +29,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 </tr>
 <tr>
-<td>Interesados<br>DUEÑOS DE FOUTIC: Cliente al que le interesa mejorar su estrategia de marketing<br><b>COMPRADORES<b>:Usuario al que le interesa adquirir ropa<br><b>DOCENTES:<b>Supervisan que el aplicativo web si cumpla con todo lo requerido</td>
+<td>Interesados<br>DUEÑOS DE FOUTIC: Cliente al que le interesa mejorar su estrategia de marketing<br><b>COMPRADORES:Usuario al que le interesa adquirir ropa<br><b>DOCENTES:<b>Supervisan que el aplicativo web si cumpla con todo lo requerido</td>
 <td>Necesidades</td>
 <td>Características del producto</td>
 <td>Beneficios</td>
