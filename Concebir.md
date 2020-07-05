@@ -29,10 +29,10 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 </tr>
 <tr>
-<td>Interesados<br>DUEÑOS DE FOUTIC: Cliente al que le interesa mejorar su estrategia de marketing<br><b>COMPRADORES:Usuario al que le interesa adquirir ropa<br><b>DOCENTES:<b>Supervisan que el aplicativo web si cumpla con todo lo requerido</td>
-<td>Necesidades</td>
-<td>Características del producto</td>
-<td>Beneficios</td>
+<td>Interesados<br>DUEÑOS DE FOUTIC: Cliente al que le interesa mejorar su estrategia de marketing<br><br>COMPRADORES:Usuario al que le interesa adquirir ropa<br><br>DOCENTES:Supervisan que el aplicativo web si cumpla con todo lo requerido<br><br>HACKERS: Identificar las vulnerabilidades del aplicativo web</td>
+<td>Necesidades<br><br>ºMejor la estrategia de marketing  de la empresa FOUTIC <br><br>ºPermitir al usuario la personalización de sus prendas<br><br>ºIdentificar las vulnerabilidades del aplicativo web</td>
+<td>Características del producto <br><br> ºPermitir la venta ropa <br><br>ºPermitir crear una cuenta <br><br>ºPermitir al usuario cambiar el estilo del atuendo <br><br>ºProporcionar un espacio en el que el usuario pueda enviar sus diseños<br><br>ºPermite que el usuario se contacte con el vendedor</td>
+<td>Beneficios<br><br>ºFacilitar la compra de productos con una modalidad virtual <br><br>ºMostrar una nueva forma de comercio<br><br>ºSubir el numero de ventas en la empresa FOUTIC</td>
 </tr>
 
 </table> 
