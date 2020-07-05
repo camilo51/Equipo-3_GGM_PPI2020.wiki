@@ -24,8 +24,8 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 ## ESPECIFICACIÓN DE LA VISIÓN
 
 <table style="height: 100%">
-<tr rowspan="4">
-<th>VISION</th>
+<tr >
+<th rowspan="4">VISION</th>
 
 </tr>
 <tr>
