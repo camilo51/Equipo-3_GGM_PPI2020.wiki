@@ -29,7 +29,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 </tr>
 <tr>
-<td>Interesados</td>
+<td>Interesados<br>**DUEÑOS DE FOUTIC**</td>
 <td>Necesidades</td>
 <td>Características del producto</td>
 <td>Beneficios</td>
