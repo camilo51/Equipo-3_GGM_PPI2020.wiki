@@ -30,9 +30,9 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 </tr>
 <tr>
 <td>Interesados<br>DUEÑOS DE FOUTIC: Cliente al que le interesa mejorar su estrategia de marketing<br><br>COMPRADORES:Usuario al que le interesa adquirir ropa<br><br>DOCENTES:Supervisan que el aplicativo web si cumpla con todo lo requerido<br><br>HACKERS: Identificar las vulnerabilidades del aplicativo web</td>
-<td>Necesidades<br><br>ºMejor la estrategia de marketing  de la empresa FOUTIC <br><br>ºPermitir al usuario la personalización de sus prendas<br><br>ºIdentificar las vulnerabilidades del aplicativo web</td>
-<td>Características del producto <br><br> ºPermitir la venta ropa <br><br>ºPermitir crear una cuenta <br><br>ºPermitir al usuario cambiar el estilo del atuendo <br><br>ºProporcionar un espacio en el que el usuario pueda enviar sus diseños<br><br>ºPermite que el usuario se contacte con el vendedor</td>
-<td>Beneficios<br><br>ºFacilitar la compra de productos con una modalidad virtual <br><br>ºMostrar una nueva forma de comercio<br><br>ºSubir el numero de ventas en la empresa FOUTIC</td>
+<td>Necesidades<br><br>-Mejor la estrategia de marketing  de la empresa FOUTIC <br><br>-Permitir al usuario la personalización de sus prendas<br><br>-Identificar las vulnerabilidades del aplicativo web</td>
+<td>Características del producto <br><br> -Permitir la venta ropa <br><br>-Permitir crear una cuenta <br><br>-Permitir al usuario cambiar el estilo del atuendo <br><br>-Proporcionar un espacio en el que el usuario pueda enviar sus diseños<br><br>-Permite que el usuario se contacte con el vendedor</td>
+<td>Beneficios<br><br>-Facilitar la compra de productos con una modalidad virtual <br><br>-Mostrar una nueva forma de comercio<br><br>-Subir el numero de ventas en la empresa FOUTIC</td>
 </tr>
 
 </table> 
