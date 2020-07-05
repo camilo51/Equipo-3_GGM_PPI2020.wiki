@@ -25,11 +25,11 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 <table style="height: 100%">
 <tr >
-<th colspan="4">VISION</th>
+<th colspan="4">VISION<br> Es un servicio para una empresa que tiene la necesidad de mejorar su estrategia de marketing y se llama FOUTIC, es un aplicativo web que mostrará las diferentes prendas de ropa que proporciona esta empresa a diferencia de tiendas online nuestro aplicativo permitirá al usuario modificar prendas vistas en la pagina y enviar sus propios diseños para ser confeccionados.</th>
 
 </tr>
 <tr>
-<td>Interesados<br>**DUEÑOS DE FOUTIC**</td>
+<td>Interesados<br>DUEÑOS DE FOUTIC: Cliente al que le interesa mejorar su estrategia de marketing<br><b>COMPRADORES<b>:Usuario al que le interesa adquirir ropa<br><b>DOCENTES:<b>Supervisan que el aplicativo web si cumpla con todo lo requerido</td>
 <td>Necesidades</td>
 <td>Características del producto</td>
 <td>Beneficios</td>
