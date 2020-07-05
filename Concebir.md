@@ -25,7 +25,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 <table style="height: 100%">
 <tr >
-<th rowspan="4">VISION</th>
+<th colspan="4">VISION</th>
 
 </tr>
 <tr>
