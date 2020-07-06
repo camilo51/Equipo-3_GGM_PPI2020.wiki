@@ -207,7 +207,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ## ALCANCE
 
-> > Introducir a la empresa FOUTIC al comercio electrónico por medio del sitio web que le proporcionaremos,
+> > Introducir a la empresa FOUTIC al comercio electrónico por medio del aplicativo web que le proporcionaremos,
 afianzando y dando a conocer sus servicios en el sector económico y así cumplir el objetivo de
 mejorar su estrategia de marketing.
 
