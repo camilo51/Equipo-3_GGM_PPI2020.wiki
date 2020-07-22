@@ -203,7 +203,6 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <td>Escontrar vulnerabilidades en el aplicativo web.</td>
 </tr>
 </table>
-=================ESTO NO SE SABE SI VA======================================
 
 ## ALCANCE
 
