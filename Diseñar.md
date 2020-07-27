@@ -13,6 +13,8 @@ Da click [aquí](https://marvelapp.com/prototype/123j8509/screen/70827369) para 
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Untitled.jpg)
 
+Da click [aquí](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Untitled.jpg) para ver la imagen mejor
+
 # **PROTOTIPO DE ALTA FIDELIDAD**
 
 En proceso...
