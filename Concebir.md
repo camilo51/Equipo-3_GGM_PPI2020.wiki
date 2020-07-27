@@ -179,6 +179,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 <td>Escontrar vulnerabilidades en el aplicativo web.</td>
 </tr>
 </table>
+
 ## VISIÓN
 > > Es un servicio para una empresa que tiene la necesidad de mejorar su estrategia de marketing y se llama FOUTIC, es un aplicativo web que mostrará las diferentes prendas de ropa que proporciona esta empresa a diferencia de tiendas online nuestro aplicativo permitirá al usuario modificar prendas vistas en la pagina y enviar sus propios diseños para ser confeccionados.
 
