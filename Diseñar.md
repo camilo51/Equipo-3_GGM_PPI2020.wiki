@@ -7,7 +7,7 @@ Da click [aquí](https://marvelapp.com/prototype/123j8509/screen/70827369) para 
 # **HISTORIA DE USUARIOS**
 
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Historia%20de%20usuarios.png)
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/HS.jpg)
 
 # **MAPA DE HISTORIA DE USUARIOS**
 
