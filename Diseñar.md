@@ -15,6 +15,9 @@ Da click [aquí](https://marvelapp.com/prototype/123j8509/screen/70827369) para 
 
 Da click [aquí](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Untitled.jpg) para ver la imagen mejor
 
+# **CUADRO DE OBJETOS CON METODOLOGÍA OOUX**
+
+
 # **PROTOTIPO DE ALTA FIDELIDAD**
 
 En proceso...
