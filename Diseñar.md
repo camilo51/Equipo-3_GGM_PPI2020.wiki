@@ -11,7 +11,7 @@ Da click [aquí](https://marvelapp.com/prototype/123j8509/screen/70827369) para 
 
 # **MAPA DE HISTORIA DE USUARIOS**
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Untitled.jpg)
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Mapa%20De%20HU.jpg)
 
 Da click [aquí](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Untitled.jpg) para ver la imagen mejor
 
