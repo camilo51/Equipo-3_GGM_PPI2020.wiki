@@ -17,6 +17,11 @@ Da click [aquí](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Un
 
 # **CUADRO DE OBJETOS CON METODOLOGÍA OOUX**
 
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Objetos%20OOUX.jpeg)
+
+# **FLUJO DE TAREAS**
+
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Diapositiva1.JPG)
 
 # **PROTOTIPO DE ALTA FIDELIDAD**
 
