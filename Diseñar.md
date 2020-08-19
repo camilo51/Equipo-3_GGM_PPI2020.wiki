@@ -24,4 +24,4 @@ Da click [aquí](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Ma
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Blank%20Diagram.jpeg)
 # **PROTOTIPO DE ALTA FIDELIDAD**
 
-En proceso...
+Da click [aquí](https://marvelapp.com/prototype/123j8509/screen/72116095) para ver prototipo de alta fidelidad
