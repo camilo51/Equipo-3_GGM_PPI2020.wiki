@@ -21,8 +21,7 @@ Da click [aquí](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Ma
 
 # **FLUJO DE TAREAS**
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Diapositiva1.JPG)
-
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Blank%20Diagram.jpeg)
 # **PROTOTIPO DE ALTA FIDELIDAD**
 
 En proceso...
