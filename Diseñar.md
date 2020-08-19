@@ -25,3 +25,6 @@ Da click [aquí](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Ma
 # **PROTOTIPO DE ALTA FIDELIDAD**
 
 Da click [aquí](https://marvelapp.com/prototype/123j8509/screen/72116095) para ver prototipo de alta fidelidad
+
+# **VALIDACION**
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/770ae03c-b99e-4302-a202-f533991e69a9.jpg)
