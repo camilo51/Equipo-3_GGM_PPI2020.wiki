@@ -4,7 +4,7 @@
 
 ## DIAGRAMA ESPINA DE PESCADO
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Falta%20de%20estrategia%20publicitaria.jpg)
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Falta%20de%20estrategia%20publicitaria.jpg)
 
 ## PROBLEMA
 
@@ -15,7 +15,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ## IDENTIFICACIÓN DE LOS INTERESADOS
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/inter.jpg)
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/inter.jpg)
 
 ### ================= Tabla #1=================
 <table style="height: 100%">
@@ -202,7 +202,7 @@ estrategia de marketing no ha obtenido muy buenos resultados.
 
 ## VALIDACIÓN DE USUARIOS
 
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Cuadrante%201.jpg) 
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Cuadrante%201.jpg) 
 
 
 
