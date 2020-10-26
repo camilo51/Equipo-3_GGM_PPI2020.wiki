@@ -8,9 +8,9 @@
 
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva1I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva2I.JPG)
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva7I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva8I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva4I.JPG)
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva7I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva5I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva9I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva10I.JPG)
