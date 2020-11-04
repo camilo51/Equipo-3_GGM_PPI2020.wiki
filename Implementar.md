@@ -21,3 +21,7 @@
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva6I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva15I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva3I.jpg)
+
+# **MODELO RELACIONAL**
+
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/modelo%20relacional.jpg)
