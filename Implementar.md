@@ -11,7 +11,7 @@
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva8I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Perfil--correcion.jpg)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Eliminarperfil--correcion2.jpg)
-![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva5I.JPG)
+![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Productos--coreccion.jpg)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva9I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva10I.JPG)
 ![](https://github.com/camilo51/Equipo-3_GGM_PPI2020/blob/master/Informacion/Diapositiva11I.JPG)
